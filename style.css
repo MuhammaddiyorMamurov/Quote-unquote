@@ -1,0 +1,112 @@
+/* quicksand-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Quicksand';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/quicksand-v37-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* quicksand-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Quicksand';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/quicksand-v37-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* quicksand-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Quicksand';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/quicksand-v37-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* quicksand-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Quicksand';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/quicksand-v37-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    height: 100%;
+}
+
+body{
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Quicksand", sans-serif;
+
+    background-image: url(prateek-katyal-8Aq6t-Khe5k-unsplash.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+.wrapper{
+    width: 100%;
+    max-width: 900px;
+    background-image: linear-gradient(rgb(152, 33, 255), rgb(128, 241, 128));
+    padding: 20px;
+    display: flex;
+    opacity: 0.9;
+    flex-direction: column;
+    gap: 18px;
+    filter: blur(7);
+    border-radius: 10px;
+    margin: 10px;
+}
+.quote-icon{
+    width: 70px;
+    height: 70px;
+}
+.quote{
+    font-size: 20px;
+    font-weight: 600;
+}
+.author{
+    margin-left: auto;
+}
+.quote-btn{
+    padding: 5px 14px;
+    width: 150px;
+    margin: auto;
+    margin-top: 20px;
+    border: 2px solid gray;
+    font-family: "Quicksand", sans-serif;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    background-image: linear-gradient(rgb(124, 4, 236), rgb(0, 166, 243));
+    transition: all 0.7s ease;
+}
+
+.quote-btn:hover{
+    transform: scale(1.1);
+    opacity: 0.6;
+    border: 2px solid black;
+}
+
+
+@media only screen and (max-width:1200px){
+    body{
+        background-position: center center;
+    }
+    .quote{
+        font-size: 25
+        px;
+
+    }
+}
